@@ -3,7 +3,7 @@ schema_version: 1
 
 context:
   name: django-dbbackup
-  version: "5.4.5"
+  version: "5.4.6"
 
 package:
   name: ${{ name|lower }}
@@ -11,7 +11,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/${{ name | replace('-', '_') }}-${{ version }}.tar.gz
-  sha256: 6d15ed288cd8a99395779a831601ac0e6a73661a6c4916a474f52b0c287f47c0
+  sha256: 4dc78852a128237803b9746d4ef9ee3dd147166d8f24f4ade0aec5bdeadaedea
 
 build:
   number: 0
